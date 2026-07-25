@@ -8,7 +8,7 @@ public class HelloController {
 	
 	@GetMapping("/hello")
 	public String hello() {
-		return "Hello from AWS CI/CD Demo - v3";
+		return "Hello from AWS CI/CD Demo - v4";
 	}
 	
 	@GetMapping("/health")
