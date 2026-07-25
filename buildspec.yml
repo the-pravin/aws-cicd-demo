@@ -3,12 +3,12 @@ version: 0.2
 phases:
   install:
     runtime-versions:
-	  java: corretto21
-			
+      java: corretto21
+
   build:
     commands:
-	  - mvn clean package
-	
-  artifacts:
-    files:
-	  - target/*.jar
+      - mvn clean package
+
+artifacts:
+  files:
+    - target/*.jar
