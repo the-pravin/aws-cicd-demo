@@ -11,6 +11,6 @@ phases:
 
 artifacts:
   files:
-    - target/*.jar
+	- target/*.jar
 	- appspec.yml
 	- scripts/**/*
